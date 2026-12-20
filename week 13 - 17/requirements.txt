@@ -1,0 +1,9 @@
+sentence-transformers
+scikit-learn
+rank-bm25
+numpy
+pymongo
+chromadb
+requests
+fastapi
+uvicorn
